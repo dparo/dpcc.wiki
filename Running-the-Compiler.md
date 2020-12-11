@@ -10,7 +10,7 @@ You can then run the compiler with
 ./run_tree/bin/dpcc
 ```
 
-which will spits out it's usage help message
+which will spit out it's usage help message
 
 
 ## Using the compiler
