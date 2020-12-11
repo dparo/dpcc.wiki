@@ -1,6 +1,6 @@
 # Running the DPCC compiler
 
-If you didn't already did it please refer to [build the compiler](clone-and-build)
+If you didn't already did it please you should to [clone and build the compiler](clone-and-build).
 
 If every step was made correctly and the build successed, the final built executable will then be placed in `run_tree/bin/dpcc`
 
