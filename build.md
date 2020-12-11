@@ -21,7 +21,7 @@ these dependencies for your system
 - Dependencies for [Ubuntu 20.04 or lower](#installing-the-dependencies-in-ubuntu-2004-or-lower)
 - Dependencies for [Mac OS](#installing-the-dependencies-in-mac-os-x)
 
-After you have the dependencies run:
+After you have the dependencies and you're cd-ed to this project directory run:
 
 ```sh
 mkdir -p build
