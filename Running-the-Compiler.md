@@ -15,12 +15,12 @@ which will spit out it's usage help message
 
 ## Using the compiler
 
-- `./run_tree/bin/dpcc lex <input> [-o <out>]`: Lex the input and show the list of tokens composing the \textbf{DPL} source in either stdout or in the given file.
+- `./run_tree/bin/dpcc lex <input> [-o <out>]`: Lex the input and show the list of tokens composing the **DPL** source in either stdout or in the given file.
 - `./run_tree/bin/dpcc parse <input> [-o <out>]`: Parse the program and produce a text representation of the AST (Abstract Syntax Tree) in either stdout or in the given file.
  - `./run_tree/bin/dpcc 3ac <input> [-o <out>]`: Parse the program and perform additional type validations and type checking. If the program is still valid emit 3AC in either stdout or in the given file.
 - `./run_tree/bin/dpcc c <input> [-o <out>]`: Same as 3AC but also emit preamble and postamble required  to promote 3AC to a  valid C program that can be compiled. The output is emitted in either stdout or in the given file.
-- `./run_tree/bin/dpcc gcc <input> [-o <out>]`: Same as \texttt{`dpcc c'} but the generated C program is piped into GCC standard input and the final executable is either compiled in \texttt{a.out} or in the given filepath. This requires GCC to be in the path.
-- `./run_tree/bin/dpcc run <input>`: Parse, typecheck, emit the C code, compile it and run it in one single command. The executable produced by GCC is outputted in a temp file (under \texttt{/tmp}), the temp executable is executed right away and then removed. The \texttt{-o} flag is ignored. This requires GCC to be in the path.
+- `./run_tree/bin/dpcc gcc <input> [-o <out>]`: Same as `dpcc c` but the generated C program is piped into GCC standard input and the final executable is either compiled in `a.out` or in the given filepath. This requires GCC to be in the path.
+- `./run_tree/bin/dpcc run <input>`: Parse, typecheck, emit the C code, compile it and run it in one single command. The executable produced by GCC is outputted in a temp file (under `/tmp`), the temp executable is executed right away and then removed. The `-o` flag is ignored. This requires GCC to be in the path.
 
 
 
