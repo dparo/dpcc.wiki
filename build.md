@@ -17,7 +17,11 @@ The most notable dependencies for building the compiler are
 Please refer in the following sections on how you can install
 these dependencies for your system
 
-After you have the dependencies run
+- Dependencies for [Ubuntu 20.10](#installing-the-dependencies-in-ubuntu-2010)
+- Dependencies for [Ubuntu 20.04 or lower](#installing-the-dependencies-in-ubuntu-2004-or-lower)
+- Dependencies for [Mac OS](#installing-the-dependencies-in-mac-os-x)
+
+After you have the dependencies run:
 
 ```sh
 mkdir -p build
@@ -35,10 +39,10 @@ The compiler will then be placed in `run_tree/bin/dpcc`
 sudo apt install gcc cmake make flex bison
 ```
 
-## Installing the dependencies in Ubuntu 20.04, Ubuntu 18.10, Ubuntu 18.04 or possibly even lower
+## Installing the dependencies in Ubuntu 20.04 or lower
 
 ```sh
-# Then install other stuff as usual
+# Install the usual stuff
 sudo apt install gcc cmake make flex bison
 
 # Get the latest Bison since the one provided in APT is not recent enough
@@ -47,7 +51,7 @@ sudo dpkg -i ./bison_3.7+dfsg-1_amd64.deb
 ```
 
 
-## Installing the dependencies in MacOsX
+## Installing the dependencies in Mac Os X
 Assuming that you have homebrew and GCC/Clang compiler you can do
 
 ```sh
