@@ -39,6 +39,8 @@ let array = [
     88, 50, 48, 80,  5
 ];
 
+print("Unsorted array\n");
+print(array);
 
 for (let cs = 1; cs < len; cs = 2 * cs) {
     for (let l = 0; l < len - 1; l = l + 2 * cs) {
@@ -102,6 +104,8 @@ You can then call `./run_tree/bin/dpcc run ./my_script.dpl` assuming that it was
 and you should obtained the following output:
 
 ```
+Unsorted array
+array = [ 15, 59, 61, 75, 12, 71, 5, 35, 44, 6, 98, 17, 81, 56, 53, 31, 20, 11, 45, 80, 8, 34, 71, 83, 64, 28, 3, 88, 50, 48, 80, 5 ]
 Sorted array
 array = [ 3, 5, 5, 6, 8, 11, 12, 15, 17, 20, 28, 31, 34, 35, 44, 45, 48, 50, 53, 56, 59, 61, 64, 71, 71, 75, 80, 80, 81, 83, 88, 98 ]
 ```
