@@ -101,7 +101,7 @@ a nice amount of language features.
 
 
 You can then call `./run_tree/bin/dpcc run ./my_script.dpl` assuming that it was placed at the root of this repo
-and you should obtained the following output:
+and you should obtain the following output:
 
 ```
 Unsorted array
