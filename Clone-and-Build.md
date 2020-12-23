@@ -2,7 +2,7 @@
 
 ## Cloning the repo
 ```sh
-git clone --recursive https://github.com/dparo/dpcc
+git clone https://github.com/dparo/dpcc
 ```
 
 ## Getting the dependencies
