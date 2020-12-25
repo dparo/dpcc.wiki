@@ -26,7 +26,7 @@ After you have the dependencies and you're cd-ed to this project directory run:
 ```sh
 mkdir -p build
 pushd build
-cmake ../
+cmake --configure Release ../
 cmake --build ./ --config Release
 popd
 ```
