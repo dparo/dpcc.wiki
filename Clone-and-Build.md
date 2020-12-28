@@ -18,8 +18,9 @@ The most notable dependencies for building the compiler are
 
 ## Building on Linux
 Your Linux distribution should provide `CMake>=3.11`. `CMake 3.11` was released on November 2018. If you use a relatively updated Linux distribution there shouldn't be a problem.
-On `Linux` the CMake build system already downloads, extracts and build the required `Flex` and `Bison` dependencies with the correct version.
-Unfortunately Flex, and Bison are still required to be installed at the current time of writing for bootstrapping the `Flex` source code.
+
+On `Linux`, the build process **automatically** downloads, extracts and build `Flex` and `Bison` dependencies with the **correct required version**.
+Unfortunately `Flex` requires `Bison` to be installed in order to perform the bootstrapping. Thus Linux users should still install the associated system-wide dependencies.
 
 ### Getting the dependencies on Debian/Ubuntu Based distros
 - Getting the dependencies
