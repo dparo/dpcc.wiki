@@ -10,7 +10,7 @@ cd dpcc
 The most notable dependencies for building the compiler are
 
 - `Unix/Posix` environment
-- `GCC` or CLANG` compiler
+- `GCC` or `CLANG` compiler
 - `CMake>=3.11` build system
 - `Flex>=2.6`
 - `Bison>=3.6`
