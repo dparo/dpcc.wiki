@@ -2,60 +2,67 @@
 
 ## Cloning the repo
 ```sh
-git clone --depth 1 https://github.com/dparo/dpcc
+git clone --recursive --depth 1 https://github.com/dparo/dpcc
+cd dpcc
 ```
 
 ## Getting the dependencies
 The most notable dependencies for building the compiler are
 
-- Unix/Posix environment
-- GCC or CLANG compiler
-- CMake build system
-- Flex
-- Bison>=3.6
+- `Unix/Posix` environment
+- `GCC` or CLANG` compiler
+- `CMake>=3.11` build system
+- `Flex>=2.6`
+- `Bison>=3.6`
 
-Please refer in the following sections on how you can install
-these dependencies for your system
 
-- Dependencies for [Ubuntu 20.10](#installing-the-dependencies-in-ubuntu-2010)
-- Dependencies for [Ubuntu 20.04 or lower](#installing-the-dependencies-in-ubuntu-2004-or-lower)
-- Dependencies for [Mac OS](#installing-the-dependencies-in-mac-os-x)
+## Building on Linux
+Please refer to your distribution if it provides `CMake>=3.11`. `CMake 3.11` was released on November 2018. If you use a relatively update linux distribution theis should'n be a problem.
+On `Linux` the CMake build system already downloads, extracts and build the required `Flex` and `Bison` dependencies with the correct version.
+Unfortunately Flex, and Bison are still required to be installed at the current time of writing for bootstrapping the `Flex` source code.
 
-After you have the dependencies and you're cd-ed to this project directory run:
+### Getting the dependencies on Debian/Ubuntu Based distros
+- Getting the dependencies
+
+  ```sh
+  sudo apt install gcc make cmake libtool flex bison 
+  ```
+### Getting the dependencies on Fedora 
+```sh
+sudo dnf install gcc make cmake libtool flex bison
+```
+
+### Getting the dependencies on Arch Linux
+```sh
+sudo pacman -S gcc make cmake libtool flex bison
+```
+
+## Building on Linux
 
 ```sh
 mkdir -p build
-pushd build
-cmake --configure Release ../
+cd build
+cmake ../
 cmake --build ./
-popd
 ```
 
-The compiler will then be placed in `run_tree/bin/dpcc`
+## Building on MacOS X
+Is assumed that the user has installed the MacOs development environment with a **C compiler** and that [Brew](https://brew.sh/) is setup on the machine.
 
-##  Installing the dependencies in Ubuntu 20.10
-
-```sh
-sudo apt install gcc cmake make flex bison
-```
-
-## Installing the dependencies in Ubuntu 20.04 or lower
-
-```sh
-# Install the usual stuff
-sudo apt install gcc cmake make flex bison
-
-# Get the latest Bison since the one provided in APT is not recent enough
-wget 'https://launchpad.net/ubuntu/+source/bison/2:3.7+dfsg-1/+build/19640339/+files/bison_3.7+dfsg-1_amd64.deb'
-sudo dpkg -i ./bison_3.7+dfsg-1_amd64.deb
-```
-
-
-## Installing the dependencies in Mac Os X
-Assuming that you have homebrew and GCC/Clang compiler you can do
+### Getting the dependencies on MacOs X
 
 ```sh
 brew install cmake flex bison
 ```
 
+### Building on MacOS
+In order to build the `dpcc` compiler we need to use the latest version of `Flex` and `Bison` which are provided through **brew**.
 
+In order to build the compiler type:
+
+```sh
+mkdir -p build
+cd build
+env PATH="/usr/local/opt/flex/bin:/usr/local/opt/bison/bin:$PATH" cmake ../
+env PATH="/usr/local/opt/flex/bin:/usr/local/opt/bison/bin:$PATH" cmake --build ./
+```
