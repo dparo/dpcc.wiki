@@ -48,7 +48,7 @@ cmake --build ./
 ```
 
 ## Building on MacOS X
-It's assumed that the user has installed the MacOs development environment with a **C compiler** and that [Brew](https://brew.sh/) is setup on the machine.
+It's assumed that the user has a workinjg MacOs development environment with a **C compiler** installed. It is also assumet that [Brew](https://brew.sh/) is setup correctly on the machine.
 
 ### Getting the dependencies on MacOs X
 
